@@ -50,7 +50,7 @@ function hanoi(from, via, to, n) {
 function exHanoi_1(start, aux, end, n) {
     alert("your function is not complete")
     return
-}  
+  }
 
 function exHanoi_2(A, B, C, D, n) {
     alert("your function is not complete")
@@ -61,21 +61,21 @@ function exHanoi_2(A, B, C, D, n) {
 function exHanoi_3(A, B, C, n) {
     alert("your function is not complete")
     return
-
+   
 }
 
 // before coding read about the extra rules for this ExHanoi
 function exHanoi_4(A, B, C, D, n) {
     alert("your function is not complete")
     return
-
+   
 }
 
 // before coding read about the extra rules for this ExHanoi
 function exHanoi_5(A, B, C, D, n) {
     alert("your function is not complete")
     return
-
+   
 }
 
 function moveDisks(from, to){
